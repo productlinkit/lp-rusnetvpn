@@ -64,7 +64,7 @@ export default function Steps() {
           <article className="b-step s2 b-reveal">
             <p className="b-step-n">Step 2</p>
             <div className="b-step-vis">
-              <img className="b-step-shot" src={appShot4Img} alt="RusnetVPN app opening on a phone" />
+              <img className="b-step-shot" src={appShot4Img} alt="RusnetVPN favorite servers on a phone" />
               <span className="b-os">
                 <span>iOS</span><span>Android</span><span>Windows</span><span>Mac</span>
               </span>

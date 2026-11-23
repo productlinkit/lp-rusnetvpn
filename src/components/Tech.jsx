@@ -35,7 +35,7 @@ export default function Tech() {
         <article className="b-tile t-app dark b-reveal">
           <h3>One tap to go private</h3>
           <p>Open the app, tap connect, and the fastest server near you does the rest.</p>
-          <div className="b-tile-phone"><img src={appShot1Img} alt="RusnetVPN app showing a connected session" /></div>
+          <div className="b-tile-phone"><img src={appShot1Img} alt="RusnetVPN home screen, ready to connect" /></div>
         </article>
 
         <article className="b-tile t-logs soft b-reveal">
