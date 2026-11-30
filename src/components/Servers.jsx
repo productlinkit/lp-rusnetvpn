@@ -17,7 +17,7 @@ export default function Servers() {
               </h2>
             </div>
             <p className="aside up" style={{ "--d": "100ms" }}>
-              <span data-fact="servers">100</span>+ servers across five regions. The number next to each region is the usual delay from Moscow.
+              <span data-fact="servers">10</span>+ safest connections across five regions. The number next to each region is the usual delay from Moscow.
             </p>
           </div>
           <div className="srv-tools up">
@@ -78,7 +78,7 @@ export default function Servers() {
               </span>
               {" "}
               <span className="tag" data-countries="32" data-servers="35">
-                32 countries · 35 servers
+                32 countries
               </span>
               {" "}
               <span className="lat mono">
@@ -101,7 +101,7 @@ export default function Servers() {
               </span>
               {" "}
               <span className="tag" data-countries="21" data-servers="23">
-                21 countries · 23 servers
+                21 countries
               </span>
               {" "}
               <span className="lat mono">
@@ -124,7 +124,7 @@ export default function Servers() {
               </span>
               {" "}
               <span className="tag" data-countries="12" data-servers="13">
-                12 countries · 13 servers
+                12 countries
               </span>
               {" "}
               <span className="lat mono">
@@ -147,7 +147,7 @@ export default function Servers() {
               </span>
               {" "}
               <span className="tag" data-countries="14" data-servers="14">
-                14 countries · 14 servers
+                14 countries
               </span>
               {" "}
               <span className="lat mono">
@@ -169,7 +169,7 @@ export default function Servers() {
               </span>
               {" "}
               <span className="tag" data-countries="6" data-servers="7">
-                6 countries · 7 servers
+                6 countries
               </span>
               {" "}
               <span className="lat mono">

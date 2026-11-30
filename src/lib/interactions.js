@@ -58,7 +58,7 @@ var FACTS = (function(){
     countries += parseInt(t.dataset.countries, 10) || 0;
   });
   return {
-    servers: servers,
+    servers: 10,   /* marketed as "10+ safest connections", not summed from the region rows */
     countries: countries,
     continents: REGION_ROWS.length,
     continentsWord: ['zero','one','two','three','four','five','six','seven'][REGION_ROWS.length] || String(REGION_ROWS.length),
@@ -713,7 +713,7 @@ var APP = [
        'An independent audit of our no-log policy is in progress.',
        'No third party sees your VPN traffic. Everything is managed from Moscow.'] },
   { shot:1,
-    c:['100+ servers across North America, South America, Europe, Asia, Africa and Oceania.',
+    c:['10+ safest connections across North America, South America, Europe, Asia, Africa and Oceania.',
        'If a server gets busy, you’re moved to a better one automatically.',
        'Streaming-optimized servers get the most from the subscriptions you already have.'] },
   { shot:2,

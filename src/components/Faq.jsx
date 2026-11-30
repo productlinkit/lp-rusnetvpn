@@ -82,13 +82,13 @@ export default function Faq() {
                 <div>
                   <p>
                     <span data-fact="servers">
-                      100
+                      10
                     </span>
-                    + servers across North America, South America, Europe, Asia, Africa and Oceania. With{" "}
+                    + safest connections across North America, South America, Europe, Asia, Africa and Oceania. With{" "}
                     <span data-fact="servers">
-                      100
+                      10
                     </span>
-                    + servers in{" "}
+                    + safest connections in{" "}
                     <span data-fact="countries">
                       90
                     </span>

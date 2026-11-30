@@ -17,7 +17,7 @@ export default function Hero() {
             </h1>
             <p className="b-hero-lead">
               RusnetVPN hides what you do online on every device. Pick from{" "}
-              <span data-fact="servers">100</span>+ servers in{" "}
+              <span data-fact="servers">10</span>+ safest connections in{" "}
               <span data-fact="countries">90</span>+ countries, and nothing you do is ever logged.
             </p>
             <div className="b-hero-cta">
@@ -105,7 +105,7 @@ export default function Hero() {
               </em>
             </div>
             <div className="l">
-              Servers ready for you
+              Safest connections
             </div>
           </div>
           <div className="st">

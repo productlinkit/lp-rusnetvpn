@@ -43,9 +43,9 @@ export default function AuthModal() {
                   </b>
                   {" "}—{" "}
                   <span data-fact="servers">
-                    100
+                    10
                   </span>
-                  + servers worldwide
+                  + safest connections worldwide
                 </span>
               </li>
               <li>

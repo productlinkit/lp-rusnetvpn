@@ -70,9 +70,9 @@ export default function Pricing() {
                 </svg>
                 <span>
                   <span data-fact="servers">
-                    100
+                    10
                   </span>
-                  + servers worldwide,{" "}
+                  + safest connections,{" "}
                   <span data-fact="countries">
                     90
                   </span>

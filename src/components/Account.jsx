@@ -345,9 +345,9 @@ export default function Account() {
                   <span className="ac-tag good" style={{ textTransform: "none", letterSpacing: "0", fontSize: "var(--fs-200)", fontWeight: "600" }}>
                     <span>
                       <span data-fact="servers">
-                        100
+                        10
                       </span>
-                      + servers,{" "}
+                      + safest connections,{" "}
                       <span data-fact="countries">
                         90
                       </span>
